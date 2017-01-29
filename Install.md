@@ -17,13 +17,13 @@
 *   `sudo apt install -y python-pip python-dev build-essential libffi-dev libssl-dev`
 
 # Download GrovePi Library
-  * `git clone https://github.com/DexterInd/GrovePi`
+* `git clone https://github.com/DexterInd/GrovePi`
 *   `cd GrovePi/`
 *   `chmod +x install.sh`
 *   `sudo ./install.sh`
 
 # Pip Install packages for Python
-  * `sudo pip install -U pip`
+* `sudo pip install -U pip`
 *   `sudo pip install requests_cache`
 *   `sudo apt install python-urllib3`
 *   `sudo pip install logging`
