@@ -1,9 +1,9 @@
 # Update and upgrade Rasbian
-`*   sudo apt update`
-`*   sudo apt upgrade`
+*   sudo apt update
+*   sudo apt upgrade
 
 # Install req packages
-`  sudo apt install autossh`
+  `sudo apt install autossh`
   `sudo apt install aptitude`
   `sudo apt install links2`
   `sudo apt install git`
