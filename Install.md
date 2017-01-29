@@ -3,18 +3,18 @@
 *   sudo apt upgrade
 
 # Install req packages
-  `sudo apt install autossh`
-  `sudo apt install aptitude`
-  `sudo apt install links2`
-  `sudo apt install git`
-  `sudo apt install python-openssl`
-  `sudo apt install tcpdump`
-  `sudo apt install flock`
-  `sudo apt install autossh`
-  `sudo apt install python-requests`
-  `sudo apt install python-pip`
-  `sudo apt install python-icalendar`
-  `sudo apt install -y python-pip python-dev build-essential libffi-dev libssl-dev`
+*   `sudo apt install autossh`
+*   `sudo apt install aptitude`
+*   `sudo apt install links2`
+*   `sudo apt install git`
+*   `sudo apt install python-openssl`
+*   `sudo apt install tcpdump`
+*   `sudo apt install flock`
+*   `sudo apt install autossh`
+*   `sudo apt install python-requests`
+*   `sudo apt install python-pip`
+*   `sudo apt install python-icalendar`
+*   `sudo apt install -y python-pip python-dev build-essential libffi-dev libssl-dev`
 
 # Download GrovePi Library
 `  git clone https://github.com/DexterInd/GrovePi`
